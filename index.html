@@ -3,25 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f4e9">
+  <meta name="theme-color" content="#f7fbfc">
   <meta name="description" content="Dr Sharvari's The Physio Hub provides physiotherapy and rehabilitation online and at our Kandivali East clinic in Mumbai.">
   <title>Dr Sharvari's The Physio Hub | Physiotherapy Clinic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#top" aria-label="The Physio Hub home">
-      <img src="logo.jpeg" alt="" class="brand-logo">
+      <img src="assets/physiohub-mark.png" alt="" class="brand-logo">
       <span class="brand-name">
-        <span><b>Dr. Sharvari's</b></span>
-        <strong>The Physio Hub</strong>
+        <span class="brand-doctor"><b>Dr. Sharvari's</b></span>
+        <strong>The <span>Physio</span><em>Hub</em></strong>
       </span>
     </a>
     <nav class="nav" id="nav" aria-label="Main navigation">
       <a href="#services">Treatments</a>
+      <a href="#movement">Movements</a>
+      <a href="#techniques">Techniques</a>
+      <a href="#knowledge">Blogs</a>
+      <a href="#reviews">Reviews</a>
       <a href="#about">About</a>
       <a href="#clinic">Clinic</a>
       <a href="#contact" class="nav-cta">Book appointment</a>
@@ -48,14 +52,7 @@
         <div class="movement-illustration" role="img" aria-label="Abstract physiotherapy movement illustration">
           <span class="movement-circle circle-one"></span>
           <span class="movement-circle circle-two"></span>
-          <svg viewBox="0 0 620 720" aria-hidden="true">
-            <path d="M318 176c-63 0-113 51-113 114 0 44 24 81 60 100v51h106v-51c36-19 60-56 60-100 0-63-50-114-113-114Z" fill="#d9aa92"/>
-            <path d="M211 276c10-86 82-138 150-99 30 17 49 48 45 84-43-3-79-20-108-51-20 29-49 51-87 66Z" fill="#24372f"/>
-            <path d="M263 445c-82 30-139 104-147 220h404c-8-116-65-190-147-220Z" fill="#f4efe2"/>
-            <path d="M139 537c70-23 139-11 204 44M482 537c-70-23-139-11-204 44" fill="none" stroke="#a8cbbf" stroke-width="28" stroke-linecap="round"/>
-            <circle cx="282" cy="337" r="7" fill="#24372f"/><circle cx="354" cy="337" r="7" fill="#24372f"/>
-            <path d="M305 385c14 9 27 9 41 0" fill="none" stroke="#24372f" stroke-width="6" stroke-linecap="round"/>
-          </svg>
+          <img class="hero-mark" src="assets/hero-physio-mark.png" alt="">
         </div>
         <div class="dose-label">
           <span>Next step</span>
@@ -83,15 +80,223 @@
       </article>
     </section>
 
-    <section class="intro" id="about">
-      <div class="intro-heading">
-        <p class="section-label">About the clinic</p>
-        <h2>Focused care.<br>Practical progress.</h2>
+    <section class="movement-section" id="movement">
+      <header class="movement-heading">
+        <div>
+          <p class="section-label">Movement library</p>
+          <h2>Small movements.<br><span>Steadier progress.</span></h2>
+        </div>
+        <p>Explore simple movement demonstrations and open each exercise for step-by-step guidance.<br><a class="movement-library-link" href="https://fitlib.samzhang.net/exercises?equipment=body-weight" target="_blank" rel="noopener noreferrer">Browse body-weight exercises <span aria-hidden="true">↗</span></a></p>
+      </header>
+      <div class="movement-grid">
+        <article class="movement-card">
+          <picture class="movement-demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/cocoons-poster.png">
+            <img src="assets/movements/cocoons.gif" alt="Animated demonstration of the cocoons abdominal exercise" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Cocoons</h3></div>
+        </article>
+        <article class="movement-card">
+          <picture class="movement-demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/close-grip-push-up-poster.png">
+            <img src="assets/movements/close-grip-push-up.gif" alt="Animated demonstration of a close-grip push-up" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Close-grip push-up</h3></div>
+        </article>
+        <article class="movement-card">
+          <picture class="movement-demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/bottoms-up-poster.png">
+            <img src="assets/movements/bottoms-up.gif" alt="Animated demonstration of the bottoms-up abdominal exercise" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Bottoms-up</h3></div>
+        </article>
+        <article class="movement-card">
+          <picture class="movement-demo movement-demo-portrait">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/balance-board-poster.png">
+            <img src="assets/movements/balance-board.gif" alt="Animated demonstration of a balance-board exercise" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Balance board</h3></div>
+        </article>
+        <article class="movement-card">
+          <picture class="movement-demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/side-bridge-v-2-poster.png">
+            <img src="assets/movements/side-bridge-v-2.gif" alt="Animated demonstration of a side bridge" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Side bridge</h3></div>
+        </article>
+        <article class="movement-card">
+          <picture class="movement-demo">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/movements/rear-decline-bridge-poster.png">
+            <img src="assets/movements/rear-decline-bridge.gif" alt="Animated demonstration of a rear decline bridge" loading="lazy" decoding="async">
+          </picture>
+          <div class="movement-card-copy"><h3>Rear decline bridge</h3></div>
+        </article>
       </div>
-      <div class="intro-copy">
-        <p class="lead">Physiotherapy that brings structure to recovery and helps you return to the life you want to live.</p>
-        <p>At Dr. Sharvari's The Physio Hub, each plan is shaped around your symptoms, routine and personal goals. We combine skilled assessment, manual therapy and progressive exercise so improvement feels clear and achievable.</p>
-        <a class="inline-link" href="#contact">Meet us for an assessment <span>↗</span></a>
+      <p class="movement-attribution">Exercise demonstrations are used with permission. Open the linked FitLib pages for exercise instructions.</p>
+    </section>
+
+    <section class="techniques-section" id="techniques">
+      <header class="techniques-heading">
+        <div>
+          <p class="section-label">Clinical toolkit</p>
+          <h2>Popular physiotherapy techniques<br><span>we use at The Physio Hub</span></h2>
+        </div>
+        <p>Techniques are selected to suit your assessment, symptoms and goals—never as a one-size-fits-all routine.</p>
+      </header>
+      <div class="techniques-grid">
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m8 24 11-11m2-6 4 4m-9-1 9 9M6 26l2-2m13-15 2-2m-5 5 2-2"/></svg>
+          <h3>Dry needling</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 23h18M10 20c0-6 2-9 6-9s6 3 6 9M13 8h6m-3 0V6M5 26h22"/></svg>
+          <h3>Cupping therapy</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 19c4 0 5-6 9-6h5l-3 3h7l4-2 2 2-7 6H14l-4-2H5m9-6 3-2h6"/></svg>
+          <h3>Manual therapy</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 5v22m10-22v22M11 10h10M11 16h10M11 22h10"/></svg>
+          <h3>Kinesiotaping</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 7 24 25M8 7l-2 5 5-2m13 15 2-5-5 2M17 14l-4 4m7 1-3 3"/></svg>
+          <h3>Joint mobilisation</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m17 4-9 14h7l-1 10 10-15h-7z"/></svg>
+          <h3>Electrotherapy</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v22m-8-4h16m-8-6c-5 0-7 3-7 6m7-6c5 0 7 3 7 6M16 5l-3 4m3-4 3 4"/></svg>
+          <h3>Postural training</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v8m0 0c-6 0-9 4-9 9m9-9c6 0 9 4 9 9m-9-9v14m-5 0 5-5 5 5"/></svg>
+          <h3>Neurodynamic techniques</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v5m0 0-7 4m7-4 7 4m-7-4v8m0 0-5 6m5-6 5 6M6 26h20m-10-1v2"/></svg>
+          <h3>Balance training</h3>
+        </article>
+        <article class="technique-card">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5v6m0 0-7 4m7-4 7 4m-7-4v8m0 0-5 6m5-6 5 6M6 26h20"/></svg>
+          <h3>Yoga &amp; Pilates</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="difference-section" id="reviews">
+      <div class="difference-layout">
+        <div class="difference-intro">
+          <p class="section-label">The Physio Hub difference</p>
+          <h2>Care that moves<br><span>with you.</span></h2>
+          <p>Thoughtful physiotherapy, tailored to your goals and everyday life.</p>
+          <div class="google-rating">
+            <span class="google-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <strong>5.0 on Google</strong>
+            <span>25 Google reviews</span>
+          </div>
+          <a class="inline-link" href="https://www.google.com/search?q=dr+sharvari+the+physio+hub+review&sca_esv=b5b374452ee9a367&sxsrf=AKL5yDhLMaOzZObZLP_0Kpc_aAU71L6K8A%3A1797794023383&source=hp&ei=5ygoa93mFeCYhvcP847giQQ&iflsig=AHSINFcAAAAAayg29z9BJ4oZZBMr3z8ypmXu3jTo-q7d&oq=dr+&gs_lp=Egdnd3Mtd2l6IgNkciAqBAgBGCcyBBAjGCcyBBAjGCcyDhAAGIAEGIoFGJECGLQHMgsQABiABBiKBRiRAjILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMg4QABiABBiKBRiRAhi0BzINEAAYgAQYigUYQxi0BzILEAAYgAQYsQMYgwEyFBAuGIAEGIoFGLEDGIMBGMcBGK8BSM4fUABY9Q9wA3gAkAEAmAF9oAGiBaoBAzAuNrABALgBA8gBAPgBAZgCCaACxAWoAgrCAhEQLhiABBixAxiDARjHARjRA8ICChAAGIAEGIoFGEPCAgoQLhiABBgUGIcCwgIUEC4YgAQYigUYjQYYsQMYxwEY0QPCAhAQLhiABBiKBRhDGMcBGNEDwgIIEAAYgAQYsQPCAg4QABiABBiKBRiNBhixA8ICDhAAGIAEGIoFGJECGMkDwgILEAAYgAQYigUYkgPCAhAQABiABBgUGIcCGLEDGIMBwgIHECMY6gIYJ8ICCxAuGIAEGLEDGIMBwgIFEAAYgATCAhMQLhiABBiKBRhDGLEDGMcBGNEDwgIIEC4YgAQYsQOYAwLiAwQYACBd4gMEGAAgXuIDBBgAIF_iAwQYACBg4gMEGAAgYeIDBBgAIGLxBfZT9A3DHZR4kgcDMy42oAfONLIHAzAuNrgHvAXCBwUwLjguMcgHFYAIAQ&sclient=gws-wiz#lrd=0x3be7b7179cecd599:0x42aee1d55b908245,1,,,," target="_blank" rel="noopener noreferrer">See patient reviews on Google <span>↗</span></a>
+          <p class="review-disclosure">Read the original patient comments on Google. No review text is reproduced here.</p>
+        </div>
+        <div class="difference-carousel" role="region" aria-roledescription="carousel" aria-label="The Physio Hub difference">
+          <div class="difference-track" id="difference-track" aria-live="off">
+            <article class="difference-card is-active" role="group" aria-roledescription="slide" aria-hidden="false">
+              <span class="difference-number">01 / LISTEN</span>
+              <h3>Your goals come first.</h3>
+              <p>Care starts by understanding what matters to you and how pain affects your day.</p>
+            </article>
+            <article class="difference-card" role="group" aria-roledescription="slide" aria-hidden="true">
+              <span class="difference-number">02 / PERSONALISE</span>
+              <h3>A plan made for you.</h3>
+              <p>Your assessment, routine and progress help shape each step of your recovery.</p>
+            </article>
+            <article class="difference-card" role="group" aria-roledescription="slide" aria-hidden="true">
+              <span class="difference-number">03 / PROGRESS</span>
+              <h3>Build confidence in movement.</h3>
+              <p>Guided exercise helps you work towards the activities you want to get back to.</p>
+            </article>
+            <article class="difference-card" role="group" aria-roledescription="slide" aria-hidden="true">
+              <span class="difference-number">04 / ACCESS</span>
+              <h3>Support that fits your life.</h3>
+              <p>Choose in-clinic, home-visit or online physiotherapy to suit your needs.</p>
+            </article>
+            <article class="difference-card" role="group" aria-roledescription="slide" aria-hidden="true">
+              <span class="difference-number">05 / PARTNER</span>
+              <h3>Clear guidance, together.</h3>
+              <p>Understand your plan and the small, practical steps that support recovery.</p>
+            </article>
+          </div>
+          <div class="difference-controls">
+            <button type="button" class="carousel-button" id="difference-prev" aria-label="Previous care principle">←</button>
+            <div class="difference-dots" role="group" aria-label="Choose a care principle">
+              <button type="button" class="difference-dot is-active" aria-label="Show care principle 1" aria-current="true"></button>
+              <button type="button" class="difference-dot" aria-label="Show care principle 2"></button>
+              <button type="button" class="difference-dot" aria-label="Show care principle 3"></button>
+              <button type="button" class="difference-dot" aria-label="Show care principle 4"></button>
+              <button type="button" class="difference-dot" aria-label="Show care principle 5"></button>
+            </div>
+            <button type="button" class="carousel-button carousel-toggle" id="difference-toggle" aria-label="Pause automatic rotation" aria-pressed="false">Ⅱ</button>
+            <button type="button" class="carousel-button" id="difference-next" aria-label="Next care principle">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="knowledge-section" id="knowledge">
+      <header class="knowledge-heading">
+        <div>
+          <p class="section-label">Blogs: Knowledge Center</p>
+          <h2>All about pain &amp; physiotherapy.</h2>
+        </div>
+        <p>All about Pain &amp; Latest in Physiotherapy Treatment with the Physiotherapy Specialist.</p>
+      </header>
+      <div class="knowledge-grid">
+        <article class="knowledge-card">
+          <p class="knowledge-meta">KNEE HEALTH · DECEMBER 2026 · SYSTEMATIC REVIEW</p>
+          <h3>Does more supervised exercise mean better knee OA outcomes?</h3>
+          <p>A review of 147 trials found no clear link between the number of supervised exercise visits and pain or function outcomes. The results varied widely, reinforcing that care should be individualised rather than based on visit count alone.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43198656/" target="_blank" rel="noopener noreferrer">Read the research <span>↗</span></a>
+        </article>
+        <article class="knowledge-card">
+          <p class="knowledge-meta">BACK PAIN · OCTOBER 2026 · SYSTEMATIC REVIEW</p>
+          <h3>Physiotherapy-guided self-management for persistent back pain</h3>
+          <p>Nine trials involving 730 people in low- and middle-income countries suggest guided self-management may help some short-term outcomes. The authors rated the evidence low to very low certainty, so stronger studies are still needed.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43200275/" target="_blank" rel="noopener noreferrer">Read the research <span>↗</span></a>
+        </article>
+        <article class="knowledge-card">
+          <p class="knowledge-meta">BACK PAIN · SEPTEMBER 2025 · META-ANALYSIS</p>
+          <h3>Exercise or manual therapy for chronic low back pain?</h3>
+          <p>A review of six trials found no conclusive overall winner. It reported a small long-term disability benefit for exercise, while rating the certainty of the evidence very low.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/40747709/" target="_blank" rel="noopener noreferrer">Read the research <span>↗</span></a>
+        </article>
+        <article class="knowledge-card">
+          <p class="knowledge-meta">GLOBAL GUIDANCE · DECEMBER 2023 · WHO</p>
+          <h3>WHO guidance for chronic primary low back pain</h3>
+          <p>WHO recommends person-centred care that may combine education, exercise and selected physical or psychological therapies. The right mix depends on the individual and their circumstances.</p>
+          <a href="https://www.who.int/news/item/07-12-2023-who-releases-guidelines-on-chronic-low-back-pain" target="_blank" rel="noopener noreferrer">Read the guideline summary <span>↗</span></a>
+        </article>
+      </div>
+      <p class="knowledge-note">These summaries are for general information, not diagnosis or a substitute for personalised clinical advice.</p>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="physio-profile-mark" aria-hidden="true">
+        <span class="profile-orbit orbit-one"></span>
+        <span class="profile-orbit orbit-two"></span>
+        <div class="profile-monogram">SS</div>
+        <p>Personal care.<br>Clear guidance.</p>
+      </div>
+      <div class="physio-profile">
+        <p class="section-label">Your physiotherapist</p>
+        <h2>Dr. Sharvari Somkuwar <span>(PT)</span></h2>
+        <p class="profile-role">Founder &amp; Physiotherapist at The Physio Hub</p>
+        <p>Dr. Sharvari Somkuwar graduated in musculoskeletal physiotherapy from Terna Medical College and Lata Mangeshkar Medical College. She has helped people with muscle and bone injuries, back and neck pain, sports injuries, and recovery after surgery.</p>
+        <p>Trained in kinesiotaping, electrotherapy, myofascial release, cupping and dry needling, she is trusted by senior citizens and busy professionals.</p>
+        <p>At our physiotherapy clinic in Kandivali, she listens to each client's concerns, explains things simply and develops a personalised plan.</p>
+        <a class="inline-link" href="#contact">Book an assessment <span>↗</span></a>
       </div>
     </section>
 
@@ -225,7 +430,7 @@
           Kandivali East, Mumbai - 400101
         </address>
         <dl class="info-grid">
-          <div><dt>Phone</dt><dd><a href="tel:+919172515386">9172515386</a></dd></div>
+          <div><dt>Phone</dt><dd id="clinic-phone"><a href="tel:+919172515386">+91 91725 15386</a></dd></div>
           <div><dt>Alternate</dt><dd><a href="tel:+918983322762">8983322762</a></dd></div>
           <div><dt>Hours</dt><dd>Monday to Saturday<br>9:00 AM–1:00 PM<br>5:00 PM–9:30 PM</dd></div>
           <div><dt>Email</dt><dd><a href="mailto:drsthephysiohub@gmail.com">drsthephysiohub@gmail.com</a></dd></div>
@@ -263,12 +468,15 @@
 
   <footer>
     <a class="brand footer-brand" href="#top">
-      <img src="logo.jpeg" alt="" class="brand-logo">
-      <span class="brand-name"><span><b>Dr. Sharvari's</b></span><strong>The Physio Hub</strong></span>
+      <img src="assets/physiohub-mark.png" alt="" class="brand-logo">
+      <span class="brand-name"><span class="brand-doctor"><b>Dr. Sharvari's</b></span><strong>The <span>Physio</span><em>Hub</em></strong></span>
     </a>
     <p>Move · Recover · Thrive</p>
-    <div class="footer-links"><a href="#services">Treatments</a><a href="#clinic">Visit</a><a href="#contact">Contact</a></div>
+    <div class="footer-links"><a href="#services">Treatments</a><a href="#knowledge">Blogs</a><a href="#reviews">Reviews</a><a href="#clinic">Visit</a><a href="#contact">Contact</a></div>
   </footer>
+  <a class="floating-contact" href="#clinic-phone" aria-label="View The Physio Hub contact number">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8 9.2 3a1 1 0 0 1 1.2.6l1.2 3.1a1 1 0 0 1-.3 1.1l-1.6 1.3a14.5 14.5 0 0 0 5.2 5.2l1.3-1.6a1 1 0 0 1 1.1-.3l3.1 1.2a1 1 0 0 1 .6 1.2l-.8 2.6a1.5 1.5 0 0 1-1.5 1.1A15.7 15.7 0 0 1 4.1 5.3a1.5 1.5 0 0 1 1.1-1.5Z"/></svg>
+  </a>
   <script src="script.js"></script>
 </body>
 </html>

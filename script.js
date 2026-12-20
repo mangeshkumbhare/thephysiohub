@@ -14,6 +14,109 @@ nav?.querySelectorAll("a").forEach((link) => {
   });
 });
 
+const carousel = document.querySelector(".difference-carousel");
+const cards = Array.from(carousel?.querySelectorAll(".difference-card") ?? []);
+const dots = Array.from(carousel?.querySelectorAll(".difference-dot") ?? []);
+const previousButton = carousel?.querySelector("#difference-prev");
+const nextButton = carousel?.querySelector("#difference-next");
+const toggleButton = carousel?.querySelector("#difference-toggle");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+if (cards.length && dots.length === cards.length) {
+  let activeIndex = 0;
+  let rotationTimer;
+  let paused = reducedMotion.matches;
+
+  const showCard = (index) => {
+    activeIndex = (index + cards.length) % cards.length;
+    cards.forEach((card, cardIndex) => {
+      const active = cardIndex === activeIndex;
+      card.classList.toggle("is-active", active);
+      card.setAttribute("aria-hidden", String(!active));
+      dots[cardIndex].classList.toggle("is-active", active);
+      if (active) {
+        dots[cardIndex].setAttribute("aria-current", "true");
+      } else {
+        dots[cardIndex].removeAttribute("aria-current");
+      }
+    });
+  };
+
+  const stopRotation = () => {
+    window.clearInterval(rotationTimer);
+    rotationTimer = undefined;
+  };
+
+  const startRotation = () => {
+    stopRotation();
+    if (!paused && !document.hidden && !reducedMotion.matches) {
+      rotationTimer = window.setInterval(() => showCard(activeIndex + 1), 5000);
+    }
+  };
+
+  const updateToggle = () => {
+    if (!toggleButton) return;
+    toggleButton.disabled = reducedMotion.matches;
+    toggleButton.setAttribute("aria-pressed", String(paused));
+    toggleButton.setAttribute(
+      "aria-label",
+      reducedMotion.matches
+        ? "Automatic rotation disabled by reduced-motion preference"
+        : paused
+          ? "Resume automatic rotation"
+          : "Pause automatic rotation"
+    );
+    toggleButton.textContent = paused ? "▶" : "Ⅱ";
+  };
+
+  const moveTo = (index) => {
+    showCard(index);
+    startRotation();
+  };
+
+  previousButton?.addEventListener("click", () => moveTo(activeIndex - 1));
+  nextButton?.addEventListener("click", () => moveTo(activeIndex + 1));
+  dots.forEach((dot, index) => {
+    dot.addEventListener("click", () => moveTo(index));
+  });
+  toggleButton?.addEventListener("click", () => {
+    paused = !paused;
+    updateToggle();
+    startRotation();
+  });
+  document.addEventListener("visibilitychange", startRotation);
+  reducedMotion.addEventListener("change", (event) => {
+    if (event.matches) paused = true;
+    updateToggle();
+    startRotation();
+  });
+
+  showCard(0);
+  updateToggle();
+  startRotation();
+}
+
+const revealTargets = document.querySelectorAll(
+  ".technique-card, .movement-card, .physio-profile, .knowledge-card, .service-card"
+);
+
+if ("IntersectionObserver" in window && !reducedMotion.matches) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("motion-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+
+  revealTargets.forEach((target) => {
+    target.classList.add("motion-reveal");
+    revealObserver.observe(target);
+  });
+  document.documentElement.classList.add("motion-enabled");
+}
+
 const form = document.querySelector("#appointment-form");
 const formStatus = document.querySelector("#form-status");
 
