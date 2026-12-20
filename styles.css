@@ -113,15 +113,14 @@ h1 span { color: var(--green); }
 .movement-card-copy { display: grid; gap: 10px; padding: 16px 17px 18px; }
 .movement-card-copy h3 { margin: 0; color: var(--ink); font-family: var(--display); font-size: clamp(17px,1.7vw,21px); font-weight: 500; line-height: 1.2; }
 .motion-enabled .movement-card.motion-visible:hover { transform: translateY(-5px); }
-.movement-attribution { margin: 20px 0 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
 .techniques-section { padding: 104px clamp(22px,5vw,72px); border-bottom: 1px solid var(--rule); background: var(--paper); }
 .techniques-heading { display: flex; justify-content: space-between; align-items: end; gap: 48px; max-width: 1300px; margin: 0 auto 38px; }
 .techniques-heading h2 { margin: 16px 0 0; font-family: var(--display); font-size: clamp(38px,4.5vw,60px); font-weight: 500; line-height: 1.08; letter-spacing: -.025em; }
 .techniques-heading h2 span { color: var(--green-deep); font-style: italic; }
 .techniques-heading > p { max-width: 390px; margin-bottom: 5px; color: var(--muted); font-size: 14px; line-height: 1.7; }
 .techniques-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 14px; max-width: 1300px; margin: 0 auto; }
-.technique-card { min-height: 130px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; padding: 20px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--white); text-align: center; box-shadow: 0 5px 16px rgba(24,43,75,.035); transition: transform .32s cubic-bezier(.22,.8,.26,1), box-shadow .32s, border-color .32s; }
-.technique-card:hover { transform: translateY(-6px) scale(1.025); border-color: rgba(21,156,163,.45); box-shadow: 0 16px 28px rgba(24,43,75,.1); }
+.technique-card { min-height: 130px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; padding: 20px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--white); text-align: center; box-shadow: 0 5px 16px rgba(24,43,75,.035); transition: transform .32s cubic-bezier(.22,.8,.26,1), background-color .32s, box-shadow .32s, border-color .32s; }
+.technique-card:hover { transform: translateY(-6px) scale(1.025); border-color: rgba(21,156,163,.45); background: #f7f4e9; box-shadow: 0 16px 28px rgba(24,43,75,.1); }
 .technique-card svg { width: 30px; height: 30px; fill: none; stroke: var(--green-deep); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .35s cubic-bezier(.22,.8,.26,1); }
 .technique-card:hover svg { transform: scale(1.14) rotate(-5deg); }
 .technique-card h3 { margin: 0; color: var(--ink); font-family: var(--body); font-size: 14px; font-weight: 600; line-height: 1.35; }
@@ -216,7 +215,7 @@ h1 span { color: var(--green); }
 .info-grid div:nth-child(odd) { border-right: 1px solid rgba(255,255,255,.16); }
 .info-grid div:nth-child(even) { padding-left: 18px; }
 .info-grid dt { margin-bottom: 8px; color: #75d1d1; font-size: 11px; text-transform: uppercase; }
-.info-grid dd { line-height: 1.55; font-size: 13px; }
+.info-grid dd { line-height: 1.55; font-size: 16px; overflow-wrap: anywhere; }
 
 .contact { display: grid; grid-template-columns: 44% 56%; padding: 112px clamp(22px,5vw,72px); background: #e5f4f4; }
 .contact-copy { padding-right: 10%; }
