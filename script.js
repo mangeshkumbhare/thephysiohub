@@ -140,6 +140,10 @@ form?.addEventListener("submit", async (event) => {
       body: new URLSearchParams(Object.fromEntries(new FormData(form)))
     });
 
+    if (!response.ok) {
+      throw new Error(`Appointment service returned HTTP ${response.status}`);
+    }
+
     const result = await response.json();
     if (!result.ok) {
       throw new Error(result.error || "Submission failed");
@@ -148,6 +152,7 @@ form?.addEventListener("submit", async (event) => {
     form.reset();
     formStatus.textContent = "Thank you. Your appointment request has been sent.";
   } catch (error) {
+    console.error("Appointment request failed:", error);
     formStatus.textContent = "We could not send the request. Please call 91725 15386.";
   } finally {
     submitButton.disabled = false;
