@@ -109,7 +109,6 @@ h1 span { color: var(--green); }
 .movement-card:hover { transform: translateY(-5px); border-color: rgba(21,156,163,.38); box-shadow: 0 16px 30px rgba(24,43,75,.1); }
 .movement-demo { display: block; overflow: hidden; aspect-ratio: 4 / 3; background: #fff; }
 .movement-demo img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.movement-demo-portrait img { object-fit: contain; }
 .movement-card-copy { display: grid; gap: 10px; padding: 16px 17px 18px; }
 .movement-card-copy h3 { margin: 0; color: var(--ink); font-family: var(--display); font-size: clamp(17px,1.7vw,21px); font-weight: 500; line-height: 1.2; }
 .motion-enabled .movement-card.motion-visible:hover { transform: translateY(-5px); }
@@ -226,6 +225,9 @@ h1 span { color: var(--green); }
 .phone-link strong { margin-top: 5px; font-family: var(--mono); font-size: 26px; color: var(--green); }
 .contact-form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-content: start; padding: 34px; border-radius: 14px; background: var(--white); box-shadow: var(--shadow); }
 .contact-form label { display: grid; gap: 8px; font-size: 12px; font-weight: 700; }
+.contact-form .field-label { display: block; }
+.required-mark { color: var(--green-deep); }
+.optional-label { color: var(--muted); font-weight: 500; }
 .contact-form label:nth-of-type(4), .contact-form label:nth-of-type(5) { grid-column: 1/-1; }
 .contact-form input, .contact-form select, .contact-form textarea { width: 100%; min-height: 48px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); padding: 12px 14px; color: var(--ink); outline: none; }
 .contact-form textarea { resize: vertical; }

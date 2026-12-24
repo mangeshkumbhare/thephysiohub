@@ -14,7 +14,7 @@ Appointment requests are sent through the Google Apps Script web app configured 
 ## Site content
 
 - The header and footer use the clinic's supplied mark in `assets/physiohub-mark.png`; the hero layers the extracted transparent mark from the supplied artwork over its existing background.
-- The Movement Library uses six locally stored exercise GIFs confirmed by the clinic as licensed for use, with static image fallbacks for reduced-motion preferences. Cards link to FitLib for exercise instructions.
+- The Movement Library features six locally stored exercise GIFs from FitLib's ExerciseGymGifsDB, with original SVG illustrations as reduced-motion fallbacks.
 - The techniques and physiotherapist profile are clinic information; movement and service cards use light scroll-reveal and hover motion.
 - The techniques section, physiotherapist profile, Fraunces/Manrope typography, and floating contact shortcut take visual inspiration from TheraCure's public website without copying its page content or brand assets.
 - Knowledge Center cards link to the original PubMed or WHO sources; their summaries are general information, not clinical advice.
