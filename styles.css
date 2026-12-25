@@ -117,7 +117,7 @@ h1 span { color: var(--green); }
 .techniques-heading h2 { margin: 16px 0 0; font-family: var(--display); font-size: clamp(38px,4.5vw,60px); font-weight: 500; line-height: 1.08; letter-spacing: -.025em; }
 .techniques-heading h2 span { color: var(--green-deep); font-style: italic; }
 .techniques-heading > p { max-width: 390px; margin-bottom: 5px; color: var(--muted); font-size: 14px; line-height: 1.7; }
-.techniques-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 14px; max-width: 1300px; margin: 0 auto; }
+.techniques-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; max-width: 1300px; margin: 0 auto; }
 .technique-card { min-height: 130px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 15px; padding: 20px 14px; border: 1px solid var(--rule); border-radius: 14px; background: var(--white); text-align: center; box-shadow: 0 5px 16px rgba(24,43,75,.035); transition: transform .32s cubic-bezier(.22,.8,.26,1), background-color .32s, box-shadow .32s, border-color .32s; }
 .technique-card:hover { transform: translateY(-6px) scale(1.025); border-color: rgba(21,156,163,.45); background: #f7f4e9; box-shadow: 0 16px 28px rgba(24,43,75,.1); }
 .technique-card svg { width: 30px; height: 30px; fill: none; stroke: var(--green-deep); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .35s cubic-bezier(.22,.8,.26,1); }
@@ -249,10 +249,9 @@ footer > p { justify-self: center; font-family: var(--mono); font-size: 12px; co
 
 .motion-enabled .motion-reveal { opacity: 0; transform: translateY(24px) scale(.96); transition: opacity .7s ease, transform .7s cubic-bezier(.22,.8,.26,1); }
 .motion-enabled .motion-reveal.motion-visible { opacity: 1; transform: translateY(0) scale(1); }
-.motion-enabled .technique-card:nth-child(5n + 2) { transition-delay: .06s; }
-.motion-enabled .technique-card:nth-child(5n + 3) { transition-delay: .12s; }
-.motion-enabled .technique-card:nth-child(5n + 4) { transition-delay: .18s; }
-.motion-enabled .technique-card:nth-child(5n) { transition-delay: .24s; }
+.motion-enabled .technique-card:nth-child(4n + 2) { transition-delay: .06s; }
+.motion-enabled .technique-card:nth-child(4n + 3) { transition-delay: .12s; }
+.motion-enabled .technique-card:nth-child(4n) { transition-delay: .18s; }
 
 @media (max-width: 900px) {
   .topbar { height: 82px; }

@@ -14,6 +14,7 @@ Appointment requests are handled through WhatsApp click-to-chat, which opens the
 ## Site content
 
 - The header and footer use the clinic's supplied mark in `assets/physiohub-mark.png`; the hero layers the extracted transparent mark from the supplied artwork over its existing background.
+- Browser tab and home-screen icons are generated from the hero mark into `assets/favicon.ico`, `assets/favicon-16.png`, `assets/favicon-32.png`, and `assets/apple-touch-icon.png`.
 - The Movement Library features six locally stored exercise GIFs from FitLib's ExerciseGymGifsDB, with original SVG illustrations as reduced-motion fallbacks.
 - The techniques and physiotherapist profile are clinic information; movement and service cards use light scroll-reveal and hover motion.
 - The techniques section, physiotherapist profile, Fraunces/Manrope typography, and floating contact shortcut take visual inspiration from TheraCure's public website without copying its page content or brand assets.
