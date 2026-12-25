@@ -9,7 +9,7 @@ Static website for the physiotherapy clinic. The site uses plain HTML, CSS and J
 3. Configure `thephysiohub.in` as the custom domain and add the GitHub Pages DNS records in GoDaddy.
 4. Enable HTTPS after DNS verification completes.
 
-Appointment requests are sent through the Google Apps Script web app configured in the form.
+Appointment requests are handled through WhatsApp click-to-chat, which opens the WhatsApp app on mobile and WhatsApp Web on desktop with a pre-filled message. The Google Apps Script web app in `apps-script/` is retained but no longer used by the site.
 
 ## Site content
 
